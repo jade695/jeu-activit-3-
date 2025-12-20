@@ -52,7 +52,7 @@ int niveau, max_choix, max_essais ; {
 
        
     
-        return niveau; 1 ; }
+        return niveau 1 ; }
 
 
 } 
