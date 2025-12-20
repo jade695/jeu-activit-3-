@@ -2,7 +2,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
- 
+
 
 void jouer_nombre_mystere (int max_valeur, int max_essais) {
       int nombre_mystere, essai, essais = 0;
@@ -20,7 +20,7 @@ do {
     scanf ("%d" , &essais); 
     essais++ ; 
 
-    if (essai < nombre_mystere) {
+    if (essais < nombre_mystere) {
         printf ( "c'est plus grand\n"); 
     }
     else if (essais > nombre_mystere) { 
@@ -51,8 +51,9 @@ int niveau, max_choix, max_essais ; {
              max_choix = -1 ; }
 
        
-    
-        return niveau 1 ; }
+          if (max_essais != -1 && essais >= max_essais) {  
+          printf ("perdu.. , Tu repars au niveau 1. \n" );  }
+        return (0); }
 
 
 } 
