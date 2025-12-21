@@ -34,6 +34,7 @@ do {
 
 
 int main(){
+    
 int niveau, max_choix, max_essais ; { 
     printf ("choisit ton niveau : (1,2,3)"); 
     scanf ("%d", &niveau ); 
@@ -42,7 +43,7 @@ int niveau, max_choix, max_essais ; {
              max_essais = -1 ;
              max_choix = -1 ;  }
              
-        else if (niveau ==2) {  
+        else if (niveau ==2) { 
              max_essais = 50;
              max_choix = -1 ; }
 
@@ -51,7 +52,7 @@ int niveau, max_choix, max_essais ; {
              max_choix = -1 ; }
 
        
-          if (max_essais != -1 && essais >= max_essais) {  
+          {  
           printf ("perdu.. , Tu repars au niveau 1. \n" );  }
         return (0); }
 
