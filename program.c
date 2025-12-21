@@ -46,15 +46,15 @@ int nombre_mystere, essai, essais = 0;
              scanf ("%d", &niveau ); 
         if (niveau==1) { 
                  max_essais = -1 ;
-                 max_choix = 100 ;  }
+                 max_choix = 1000 ;  }
                                                                                                                
          else if (niveau ==2) { 
                  max_essais = 50;
-                 max_choix = 1000000 ; }
+                 max_choix = 1000 ; }
         
         else if (niveau==3) {
                  max_essais = 10;
-                 max_choix = 1000000 ; }
+                 max_choix = 1000 ; }
 
         resultat = jouer_nombre_mystere (max_choix, max_essais) ; 
 
